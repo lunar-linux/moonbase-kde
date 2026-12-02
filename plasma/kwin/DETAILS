@@ -1,13 +1,13 @@
           MODULE=kwin
-         VERSION=6.8.3
+         VERSION=6.8.4
           SOURCE=$MODULE-$VERSION.tar.xz
       SOURCE_URL=$KDE_URL/stable/plasma/$VERSION/
-      SOURCE_VFY=sha256:fd5cb783f220ea4526a9afee2f72b582c3e87ef7f91b19bc5c7a6662ffe7fbdc
+      SOURCE_VFY=sha256:f5aab060c861f0961b747585da631d7bd781052d5096335af2afbec535daad2b
 SOURCE_DIRECTORY=$BUILD_DIRECTORY/$MODULE-$VERSION
         WEB_SITE=https://projects.kde.org/projects/kde/workspace/kwin
         REPLACES=kwayland-server
          ENTERED=20150504
-         UPDATED=20261115
+         UPDATED=20261201
            SHORT="KDE Window manager"
 
 cat << EOF

@@ -9,6 +9,7 @@ OPTS+=" -DKDE_INSTALL_USE_QT_SYS_PATHS=ON \
         -DCMAKE_BUILD_TYPE=Release \
         -DBUILD_WITH_QT6=ON \
         -DGLIBC_LOCALE_GEN=OFF \
+        -DINSTALL_SDDM_WAYLAND_SESSION=ON \
         -Wno-author"
 
 if in_depends $MODULE kio-fuse; then
