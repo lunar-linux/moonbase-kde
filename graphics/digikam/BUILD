@@ -7,12 +7,14 @@ export CMAKE_CXX_FLAGS="$CXXFLAGS -ffat-lto-objects -I/usr/include/Imath"
 OPTS+=" -DENABLE_AKONADICONTACTSUPPORT=ON \
         -DENABLE_KFILEMETADATASUPPORT=ON \
         -DENABLE_MEDIAPLAYER=ON \
+        -DENABLE_QWEBENGINE=ON \
         -DENABLE_APPSTYLES=ON \
         -DBUILD_WITH_QT6=ON   \
         -DKDE_INSTALL_USE_QT_SYS_PATHS=ON \
-        -DENABLE_QWEBENGINE=ON \
         -DCMAKE_INSTALL_PREFIX=/usr \
         -DCMAKE_BUILD_TYPE=Release \
+        -DBUILD_TESTING=OFF \
+        -DENABLE_NLSEARCH_LLAMACPP=OFF \
         -Wno-dev"
 
 cmake -B $MODULE-$VERSION -S . -G Ninja $OPTS &&

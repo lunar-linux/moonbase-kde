@@ -1,12 +1,12 @@
           MODULE=digikam
-         VERSION=9.1.0
+         VERSION=9.2.0
           SOURCE=digiKam-$VERSION.tar.xz
       SOURCE_URL=$KDE_URL/stable/$MODULE/${VERSION%-*}/
-      SOURCE_VFY=sha256:a7309191e9a4787853cb3ac4136e4f8d7c044b40338dc42c7e422c37625b72e1
+      SOURCE_VFY=sha256:51a1200367364dce79d3e1abe48a9873d1b0a78d2444be21b6de098ec594718f
 SOURCE_DIRECTORY=$BUILD_DIRECTORY/$MODULE-${VERSION%-*}
         WEB_SITE=http://www.digikam.org/
          ENTERED=20090318
-         UPDATED=20260831
+         UPDATED=20261202
            SHORT="KDE version of digikam"
 
 cat << EOF

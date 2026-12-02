@@ -1,25 +1,34 @@
-depends glib-2
+depends expat
+depends libusb
 depends libxml2
 depends libxslt
 depends libpgf
 depends jasper
-depends libusb
-depends expat
 depends exiv2
+depends libjpeg-turbo
+depends ImageMagick
 depends eigen
-depends gphoto2
+depends libpng
+depends x265
 depends libksane
 depends kfilemetadata
 depends Image-ExifTool
 
-optional_depends ccache "-DBUILD_WITH_CCACHE=ON" "-DBUILD_WITH_CCACHE=OFF" "Use ccache while building"
+#depends gphoto2
 
-optional_depends qt6-webengine "-DENABLE_QWEBENGINE=ON" "-DENABLE_QWEBENGINE=OFF" "for webengine support"
+optional_depends ccache \
+                 "-DBUILD_WITH_CCACHE=ON" \
+                 "-DBUILD_WITH_CCACHE=OFF" \
+                 "Use ccache while building"
+
+optional_depends qt6-webengine \
+                 "-DENABLE_QWEBENGINE=ON" \
+                 "-DENABLE_QWEBENGINE=OFF" \
+                 "for webengine support"
 
 optional_depends lcms2   "" "" "for color management support"
 optional_depends lensfun "" "" "for camera lens correction support"
 optional_depends doxygen "" "" "for documentation"
-#optional_depends libgpod "" "" "for for Ipod support"
 optional_depends opencv  "" "" "for computer vision library support"
 
 optional_depends %MYSQL \
