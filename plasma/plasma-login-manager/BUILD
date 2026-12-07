@@ -8,7 +8,7 @@ add_priv_user plasmalogin -d /var/lib/plasmalogin -g plasmalogin &&
 OPTS+=" -DCMAKE_INSTALL_PREFIX=/usr \
         -DCMAKE_BUILD_TYPE=Release \
         -DBUILD_WITH_QT6=ON \
-        -DDBUS_CONFIG_FILENAME=plasmalogin_org.freedesktop.DisplayManager.conf \
+        -DDBUS_CONFIG_FILENAME=plasma_org.freedesktop.DisplayManager.conf \
         -DINSTALL_PAM_CONFIGURATION=OFF \
         -Wno-author"
 
