@@ -19,4 +19,6 @@ prepare_install
 cmake --install $MODULE-$VERSION
 
 cp $SCRIPT_DIRECTORY/plasmalogin.conf /etc/ &&
-cp $SCRIPT_DIRECTORY/plasmalogin $SCRIPT_DIRECTORY/plasmalogin-autologin $SCRIPT_DIRECTORY/plasmalogin-greeter /etc/pam.d/
+cp $SCRIPT_DIRECTORY/plasmalogin $SCRIPT_DIRECTORY/plasmalogin-autologin $SCRIPT_DIRECTORY/plasmalogin-greeter /etc/pam.d/ &&
+
+chown plasmalogin:plasmalogin /var/lib/plasmalogin
