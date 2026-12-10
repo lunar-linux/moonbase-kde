@@ -1,12 +1,12 @@
           MODULE=kdialog
-         VERSION=26.08.3
+         VERSION=26.12.0
           SOURCE=$MODULE-$VERSION.tar.xz
       SOURCE_URL=$KDE_URL/stable/release-service/$VERSION/src
-      SOURCE_VFY=sha256:64cbdf30d29f26c0535d66494a3032860e700922deb44b3839e2ab171e639a66
+      SOURCE_VFY=sha256:07ceb3310b5d1e17ca712c4e36a26d0a83f2d486b53f559d7491404cef7a3659
    MODULE_PREFIX=${KDE_INSTALL_DIR:-/usr}
         WEB_SITE=http://utils.kde.org/projects/kgpg/
          ENTERED=20171201
-         UPDATED=20261115
+         UPDATED=20261210
            SHORT="Display dialog boxes from shell scripts"
 
 cat << EOF

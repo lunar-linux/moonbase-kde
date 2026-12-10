@@ -1,12 +1,12 @@
           MODULE=kmailtransport
-         VERSION=26.08.3
+         VERSION=26.12.0
           SOURCE=$MODULE-$VERSION.tar.xz
       SOURCE_URL=$KDE_URL/stable/release-service/$VERSION/src
-      SOURCE_VFY=sha256:6df7dfed390c016ba0460cabf9b83743b78e458a2a51051cc738edadc5c7a7ce
+      SOURCE_VFY=sha256:9922e491da70256170d48bbf36cfea1272593fb1112d993c4698bf048db5ea52
    MODULE_PREFIX=${KDE_INSTALL_DIR:-/usr}
         WEB_SITE=http://techbase.kde.org/Getting_Started/Build/KDE4/Troubleshooting
          ENTERED=20151122
-         UPDATED=20261115
+         UPDATED=20261210
            SHORT="A mail transport service"
 
 cat << EOF

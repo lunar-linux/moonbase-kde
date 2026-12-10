@@ -1,12 +1,12 @@
           MODULE=kpkpass
-         VERSION=26.08.3
+         VERSION=26.12.0
           SOURCE=$MODULE-$VERSION.tar.xz
       SOURCE_URL=$KDE_URL/stable/release-service/$VERSION/src
-      SOURCE_VFY=sha256:8dc57d083b02d5f1777547ffee25b55c46b866969e5c11eddb2e82b1e0f151dc
+      SOURCE_VFY=sha256:247785d7bb76b9155c926ed09c250d9e5fc2633e9508a5219384c719d481d1e8
    MODULE_PREFIX=${KDE_INSTALL_DIR:-/usr}
         WEB_SITE=https://api.kde.org/kdepim/kpkpass/html/index.html
          ENTERED=20180817
-         UPDATED=20261115
+         UPDATED=20261210
            SHORT="Library to deal with Apple Wallet pass files"
 
 cat << EOF

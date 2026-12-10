@@ -1,12 +1,12 @@
           MODULE=kgpg
-         VERSION=26.08.3
+         VERSION=26.12.0
           SOURCE=$MODULE-$VERSION.tar.xz
       SOURCE_URL=$KDE_URL/stable/release-service/$VERSION/src
-      SOURCE_VFY=sha256:7ebc207545aeac3b8797d2dd3dd06e28f25e87fa4e0410407100869dbcd1d361
+      SOURCE_VFY=sha256:6cf250fa0f263ffd9a4f97c16de53670a8c95935e10af70461eabf6bb4b4116a
    MODULE_PREFIX=${KDE_INSTALL_DIR:-/usr}
         WEB_SITE=http://utils.kde.org/projects/kgpg/
          ENTERED=20120125
-         UPDATED=20261115
+         UPDATED=20261210
            SHORT="A simple GUI for GnuPG"
 
 cat << EOF

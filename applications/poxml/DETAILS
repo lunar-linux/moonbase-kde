@@ -1,12 +1,12 @@
           MODULE=poxml
-         VERSION=26.08.3
+         VERSION=26.12.0
           SOURCE=$MODULE-$VERSION.tar.xz
       SOURCE_URL=$KDE_URL/stable/release-service/$VERSION/src
-      SOURCE_VFY=sha256:f044b7e6e6f07a212a1f0f531ceb3cd6632fa2a84a6cb52b9ca781f67a9ad355
+      SOURCE_VFY=sha256:841f8d34cfead8429a83b8830dd8e092b6529a3493c6537550e39a063ca37bdb
    MODULE_PREFIX=${KDE_INSTALL_DIR:-/usr}
         WEB_SITE=https://projects.kde.org/projects/kde/kdesdk/poxml
          ENTERED=20130814
-         UPDATED=20261115
+         UPDATED=20261210
            SHORT="Translates DocBook XML files using gettext po files"
 
 cat << EOF

@@ -1,12 +1,12 @@
           MODULE=kldap
-         VERSION=26.08.3
+         VERSION=26.12.0
           SOURCE=$MODULE-$VERSION.tar.xz
       SOURCE_URL=$KDE_URL/stable/release-service/$VERSION/src
-      SOURCE_VFY=sha256:a3460ece61ab2bb48f6eef24375317c22e897336912bc95ba9fecfb0d21597c2
+      SOURCE_VFY=sha256:c85e280c436a1c7b2369ae3c7e55a668c06635acb301c193a7ca4c9046400aec
    MODULE_PREFIX=${KDE_INSTALL_DIR:-/usr}
         WEB_SITE=https://projects.kde.org/kldap
          ENTERED=20151122
-         UPDATED=20261115
+         UPDATED=20261210
            SHORT="LDAP access API for KDE"
 
 cat << EOF

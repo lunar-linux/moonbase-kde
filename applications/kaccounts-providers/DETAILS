@@ -1,12 +1,12 @@
           MODULE=kaccounts-providers
-         VERSION=26.08.3
+         VERSION=26.12.0
           SOURCE=$MODULE-$VERSION.tar.xz
       SOURCE_URL=$KDE_URL/stable/release-service/$VERSION/src
-      SOURCE_VFY=sha256:bec64fd9f9098969b12136af44c0b9b3a983cfba10a5fd25a035b8e9a09c743b
+      SOURCE_VFY=sha256:b8280a06b5fafb39da52cfb758df7f71ff027ed07f8a80701e39c7c0729f854d
    MODULE_PREFIX=${KDE_INSTALL_DIR:-/usr}
         WEB_SITE=http://kde.org/applications/system/$MODULE
          ENTERED=20151201
-         UPDATED=20261115
+         UPDATED=20261210
            SHORT="Administer web accounts"
 
 cat << EOF

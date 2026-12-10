@@ -1,12 +1,12 @@
           MODULE=kdenetwork-filesharing
-         VERSION=26.08.3
+         VERSION=26.12.0
           SOURCE=$MODULE-$VERSION.tar.xz
       SOURCE_URL=$KDE_URL/stable/release-service/$VERSION/src
-      SOURCE_VFY=sha256:bb89e807c41fd6dc869f18a2e8f96cd6d39e800eb754e8ee51234e0705928e1d
+      SOURCE_VFY=sha256:a25500787d74b28b8503d048413660b1fd0b7a246bd6cbaf21aa773e007ba6e6
    MODULE_PREFIX=${KDE_INSTALL_DIR:-/usr}
         WEB_SITE=http://www.kde.org/
          ENTERED=20130814
-         UPDATED=20261115
+         UPDATED=20261210
            SHORT="Konqueror plugin to share a directory with the local network"
 
 cat << EOF

@@ -1,12 +1,12 @@
           MODULE=mbox-importer
-         VERSION=26.08.3
+         VERSION=26.12.0
           SOURCE=$MODULE-$VERSION.tar.xz
       SOURCE_URL=$KDE_URL/stable/release-service/$VERSION/src
-      SOURCE_VFY=sha256:aed22826507e07d983afd526a910a19c5b51024a808f11dfbdccf082b69368de
+      SOURCE_VFY=sha256:342edfc403d131e8698317332de575b4c2827358ef4974100df987e0de63f450
    MODULE_PREFIX=${KDE_INSTALL_DIR:-/usr}
         WEB_SITE=https://projects.kde.org/kldap
          ENTERED=20151122
-         UPDATED=20261115
+         UPDATED=20261210
            SHORT="Import mbox files to kmail"
 
 cat << EOF

@@ -1,12 +1,12 @@
           MODULE=kunifiedpush
-         VERSION=26.08.3
+         VERSION=26.12.0
           SOURCE=$MODULE-$VERSION.tar.xz
       SOURCE_URL=$KDE_URL/stable/release-service/$VERSION/src
-      SOURCE_VFY=sha256:01508999563915689401c2fe4dd608a61bb1f7a37dd095a91befcdb79823e6d1
+      SOURCE_VFY=sha256:d882e16ee5cf6dadacb089cb503a517c6c3b2975a95c5141bb3a03ba6bdf94e1
    MODULE_PREFIX=${KDE_INSTALL_DIR:-/usr}
         WEB_SITE=https://invent.kde.org/libraries/kunifiedpush
          ENTERED=20250814
-         UPDATED=20261115
+         UPDATED=20261210
            SHORT="UnifiedPush client library and distributor daemon"
 
 cat << EOF
