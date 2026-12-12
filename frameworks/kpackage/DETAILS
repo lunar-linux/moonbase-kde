@@ -1,11 +1,11 @@
     MODULE=kpackage
-   VERSION=6.32.0
+   VERSION=6.33.0
     SOURCE=$MODULE-$VERSION.tar.xz
 SOURCE_URL=$KDE_URL/stable/frameworks/$(module_version kf5)
-SOURCE_VFY=sha256:f3959f4a5956a29ce9bd083410d7df63d4f93a1a4e451cb87c2ccf834995e3ca
+SOURCE_VFY=sha256:ccf924749aa2e1a16c003bd04a9739632259d38883e82b52a9d98fe79f13429e
   WEB_SITE=https://projects.kde.org/projects/frameworks/kpackage
    ENTERED=20150205
-   UPDATED=20261115
+   UPDATED=20261211
      SHORT="install and load packages of non binary content"
 
 cat << EOF

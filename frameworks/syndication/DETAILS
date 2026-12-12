@@ -1,12 +1,12 @@
           MODULE=syndication
-         VERSION=6.32.0
+         VERSION=6.33.0
           SOURCE=$MODULE-$VERSION.tar.xz
       SOURCE_URL=$KDE_URL/stable/frameworks/$(module_version kf5)
 SOURCE_DIRECTORY=$BUILD_DIRECTORY/${MODULE%-*}-$VERSION
-      SOURCE_VFY=sha256:a1fc7e412e56ed9e457edd8c7295865007f89ea082c829245667f5321babfdf0
+      SOURCE_VFY=sha256:be3336238146f680d7d972735faff6b979ad9860a42e227dc7bd16591d4263f0
         WEB_SITE=http://kde.org/applications/syndication
          ENTERED=20181214
-         UPDATED=20261115
+         UPDATED=20261211
            SHORT="RSS and Atom parser library"
 
 cat << EOF
