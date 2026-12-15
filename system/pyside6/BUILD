@@ -4,16 +4,14 @@ export PYTHONDONTWRITEBYTECODE=1
 
 OPTS+=" -DCMAKE_INSTALL_PREFIX=/usr \
         -DCMAKE_BUILD_TYPE=Release \
-        -DSHIBOKEN_PYTHON_LIBRARIES=$(pkgconf python3-embed --libs) \
         -DBUILD_TESTS=OFF \
-        -DFORCE_LIMITED_API=OFF \
-        -DNO_QT_TOOLS=no"
+        -DSHIBOKEN_PYTHON_LIBRARIES=$(pkgconf python3-embed --libs) \
+        -DNO_QT_TOOLS=ON"
 
 cmake -B $MODULE-$VERSION -S . -G Ninja $OPTS &&
-cmake --build $MODULE-$VERSION &&
+PYTHONPATH="$PWD"/build/sources cmake --build $MODULE-$VERSION &&
+export PATH="/usr/lib/qt6/bin:$PATH"
+python setup.py egg_info --build-type=all &&
 
 prepare_install
-cmake --install $MODULE-$VERSION/sources/shiboken6 &&
-cmake --install $MODULE-$VERSION/sources/shiboken6_generator &&
-cmake --install $MODULE-$VERSION/sources/pyside6 &&
-cmake --install $MODULE-$VERSION/sources/pyside-tools
+cmake --install $MODULE-$VERSION
