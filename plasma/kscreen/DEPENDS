@@ -1,5 +1,13 @@
+depends wayland-protocols
+depends layer-shell-qt
 depends qt6-base
 depends qt6-declarative
 depends qt6-sensors
+depends qt6-wayland
 depends extra-cmake-modules
-depends kf5
+depends libplasma
+depends kimageformats # A runtime requirement
+depends ki18n
+depends ksvg
+depends kscreen
+depends kitemmodels
