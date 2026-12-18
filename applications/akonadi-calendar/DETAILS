@@ -3,18 +3,13 @@
           SOURCE=$MODULE-$VERSION.tar.xz
       SOURCE_URL=$KDE_URL/stable/release-service/$VERSION/src
       SOURCE_VFY=sha256:4c717f781ae8356b5cea37085f8b5d7f3f602680b82c728e9dcd50982d3fedc1
-        WEB_SITE=http://techbase.kde.org/Getting_Started/Build/KDE4/Troubleshooting
+        WEB_SITE=https://github.com/KDE/akonadi-calendar
          ENTERED=20151122
          UPDATED=20261210
-           SHORT="A PIM layer for KDE 4.x"
+           SHORT="A bridge library akonadi and kcalendarcore"
 
 cat << EOF
-Akonadi is a PIM layer, which provides an asynchronous API to access all kind
-of PIM data (e.g. mails, contacts, events, todos etc.).
-It consists of several processes (generally called the Akonadi server) and a
-library (called client library) which encapsulates the communication between
-the client and the server.
-This directory contains the sources of the Akonadi server and all the
-infrastructure that is needed to build the client libraries and the application
-which want to make use of Akonadi.
+Akonadi Calendar is a library that effectively bridges the type-agnostic API of the
+Akonadi client libraries and the domain-specific KCalCore library. It provides jobs,
+models and other helpers to make working with events and calendars through Akonadi easier.
 EOF
