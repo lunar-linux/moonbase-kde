@@ -3,12 +3,13 @@
           SOURCE=$MODULE-$VERSION.tar.xz
       SOURCE_URL=$KDE_URL/stable/release-service/$VERSION/src
       SOURCE_VFY=sha256:1eba165d788a72293ad7b125a02872336da81c3972e08b2917f28f81a06ff12b
-        WEB_SITE=http://dolphin.kde.org/
+        WEB_SITE=https://apps.kde.org/dolphin_plugins/
          ENTERED=20130814
          UPDATED=20261210
            SHORT="File management of svn, git, hg, bazaar and dropbox"
 
 cat << EOF
-Provides dolphin plugins for file management of svn, git, hg, bazaar and
-dropbox.
+These plugins integrate Dolphin with the revision control systems Bazaar, Mercurial and
+Git. A Dropbox plugin gives action items to keep your files synced to the Dropbox service.
+A disk image integration plugin adds a mount or unmount action.
 EOF
