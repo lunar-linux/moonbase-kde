@@ -4,11 +4,14 @@
       SOURCE_URL=$KDE_URL/stable/release-service/$VERSION/src
       SOURCE_VFY=sha256:9ede0c67b3b1b6bd117a11b1c928739cfe525826d56fa3954cc9e2fb36f871e0
    MODULE_PREFIX=${KDE_INSTALL_DIR:-/usr}
-        WEB_SITE=http://utils.kde.org/projects/ark/
+        WEB_SITE=https://apps.kde.org/kio_audiocd/
          ENTERED=20120801
          UPDATED=20261210
-           SHORT="kio slave for audio CDs"
+           SHORT="KIO worker enabling KIO-aware applications"
 
 cat << EOF
-A kio slave for audio CDs.
+KIO AudioCD is a KIO worker that enables KIO-aware applications (such as Dolphin or k3b)
+to access audio and CD text data on the audio compact disks. It allows transparent drag
+and drop conversion of audio data into the popular formats and has a configuration System
+Settings module available in the "Connected Devices" section.
 EOF
