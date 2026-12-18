@@ -4,12 +4,18 @@
       SOURCE_URL=$KDE_URL/stable/release-service/$VERSION/src
       SOURCE_VFY=sha256:09bf4fb6e0a5624c20de58c15fcbfce9e9d55ae5df9daeed289a253cea4dd463
    MODULE_PREFIX=${KDE_INSTALL_DIR:-/usr}
-        WEB_SITE=http://utils.kde.org/projects/ark/
+        WEB_SITE=https://apps.kde.org/ark/
          ENTERED=20120125
          UPDATED=20261210
-           SHORT="managing various archive formats"
+           SHORT="graphical file compression/decompression utility"
 
 cat << EOF
-Ark is a program for managing various archive formats within the KDE
-environment.
+Ark is a graphical file compression/decompression utility with support for
+multiple formats, including tar, gzip, bzip2, rar and zip, as well as
+CD-ROM images. Ark can be used to browse, extract, create, and modify archives.
+
+Features:
+
+Several formats supported: gzip, bzip2, zip, rar, 7z and more
+Preview file contents without extracting files
 EOF
