@@ -3,11 +3,16 @@
           SOURCE=$MODULE-$VERSION.tar.xz
       SOURCE_URL=$KDE_URL/stable/release-service/${VERSION}/src
       SOURCE_VFY=sha256:9183717f72c2a937fead2a5819b5d6f400c38b1345e73fa389a456d20d586a16
-        WEB_SITE=http://kde.org/applications/system/dolphin
+        WEB_SITE=https://apps.kde.org/dolphin/
          ENTERED=20151122
          UPDATED=20261210
-           SHORT="file manager"
+           SHORT="KDE's file manager"
 
 cat << EOF
-File manager.
+Dolphin is KDE's file manager that lets you navigate and browse the contents of your
+hard drives, USB sticks, SD cards, and more. Creating, moving, or deleting files and
+folders is simple and fast.
+
+Dolphin also comes with an integrated terminal that allows you to run commands on the
+current folder. 
 EOF
