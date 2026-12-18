@@ -4,11 +4,14 @@
       SOURCE_URL=$KDE_URL/stable/release-service/$VERSION/src
       SOURCE_VFY=sha256:055fdf0de10a799178c1d9eea810b6dd28331a67e955e63d5e28212e3f218f4f
    MODULE_PREFIX=${KDE_INSTALL_DIR:-/usr}
-        WEB_SITE=http://edu.kde.org/kig
+        WEB_SITE=https://api.kde.org/legacy/4.12-api/kdeedu-apidocs/analitza/html/index.html
          ENTERED=20120125
          UPDATED=20261210
-           SHORT="add mathematical features to your program"
+           SHORT="a library that work with mathematical objects"
 
 cat << EOF
-Analitza will let you add mathematical features to your program.
+Analitza is a library that work with mathematical objects. Analitza add mathematical
+features to your program, such as symbolic computations and some numerical methods;
+for instance the library can parse mathematical expressions and let you evaluate and
+draw them.
 EOF
