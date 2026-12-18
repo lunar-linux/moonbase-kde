@@ -7,8 +7,15 @@
         WEB_SITE=https://community.kde.org/KDE_PIM
          ENTERED=20171201
          UPDATED=20261210
-           SHORT="import email into kmail"
+           SHORT="import emails, settings, addressbook and calendar data into kmail"
 
 cat << EOF
-Import email into kmail.
+Import Wizard allows to import emails, settings, addressbook and calendar data
+detected in your user account from the following mailers:
+
+Trojit, Evolution 1.x - 3.x, OS X Mail, Opera, Sylpheed, Thunderbird/Mozilla,
+The Bat!, Outlook Express, Balsa, Pegasus-Mail, and Claws Mail.
+
+Additionally you can use the manual import for KMail Archive, mbox (Unix, Evolution),
+KMail Maildirs, Icedove, Lotus Notes, Plain Text and Mailman Archives.
 EOF
