@@ -32,6 +32,6 @@ optional_depends doxygen "" "" "for documentation"
 optional_depends opencv  "" "" "for computer vision library support"
 
 optional_depends %MYSQL \
-                "-DENABLE_MYSQLSUPPORT=ON -DENABLE_INTERNALMYSQL=ON" \
-                "-DENABLE_MYSQLSUPPORT=OFF -DENABLE_INTERNALMYSQL=ON" \
+                "-DENABLE_MARIADBSUPPORT=ON -DENABLE_INTERNALMARIADB=ON" \
+                "-DENABLE_MARIADBSUPPORT=OFF -DENABLE_INTERNALMARIADB=ON" \
                 "for %MYSQL database support, ${PROBLEM_COLOR}say NO to use digikam provided server${DEFAULT_COLOR}" n
