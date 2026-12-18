@@ -7,8 +7,10 @@
         WEB_SITE=https://community.kde.org/KDE_PIM
          ENTERED=20171201
          UPDATED=20261210
-           SHORT="Libraries and daemons to implement Contact Management in Akonadi"
+           SHORT="libraries to implement Contact Management in Akonadi"
 
 cat << EOF
-Libraries and daemons to implement Contact Management in Akonadi.
+Akonadi Contacts is a library that effectively bridges the type-agnostic API of the
+Akonadi client libraries and the domain-specific KContacts library. It provides jobs,
+models and other helpers to make working with contacts and addressbooks through Akonadi easier.
 EOF
