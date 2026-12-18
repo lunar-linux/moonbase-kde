@@ -4,11 +4,12 @@
       SOURCE_URL=$KDE_URL/stable/release-service/$VERSION/src
       SOURCE_VFY=sha256:7993280bffb61381ca1e2c793be1ec4332d50e76a2f297febe55ec26fb4ae343
    MODULE_PREFIX=${KDE_INSTALL_DIR:-/usr}
-        WEB_SITE=https://community.kde.org/KDE_PIM
+        WEB_SITE=https://apps.kde.org/akregator/
          ENTERED=20171201
          UPDATED=20261210
-           SHORT="a feed reader"
+           SHORT="a news feed reader"
 
 cat << EOF
-A feed reader.
+Akregator is a news feed reader. It enables you to follow news sites, blogs and other
+RSS/Atom-enabled websites without the need to manually check for updates using a web browser. 
 EOF
