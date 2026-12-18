@@ -4,12 +4,12 @@
       SOURCE_URL=$KDE_URL/stable/release-service/$VERSION/src
       SOURCE_VFY=sha256:b420576bb7c03bf5cda17f97b0e6cf5486c8e36b4924aa872972b78f0b53c0bf
    MODULE_PREFIX=${KDE_INSTALL_DIR:-/usr}
-        WEB_SITE=http://methylblue.com/filelight/
+        WEB_SITE=https://apps.kde.org/filelight/
          ENTERED=20120125
          UPDATED=20261210
            SHORT="Interactive map of disk usage on your computer"
 
 cat << EOF
-An interactive map of concentric, segmented rings that help visualise disk
-usage on your computer.
+Filelight is an application to visualize the disk usage on your computer by
+showing folders using an easy-to-understand view of concentric rings.
 EOF
