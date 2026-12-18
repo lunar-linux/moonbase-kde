@@ -4,12 +4,11 @@
       SOURCE_URL=$KDE_URL/stable/release-service/$VERSION/src
       SOURCE_VFY=sha256:7a5fb3aeec3c7345f6bce57921da610d104f4c36f6ec8101be11fba1e4ad0741
    MODULE_PREFIX=${KDE_INSTALL_DIR:-/usr}
-        WEB_SITE=http://www.kde.org/applications/multimedia/dragonplayer/
+        WEB_SITE=https://apps.kde.org/ffmpegthumbs/
          ENTERED=20120801
          UPDATED=20261210
-           SHORT="video thumbnailer using ffmpeg"
+           SHORT="FFmpeg Thumbnailer is a video thumbnail generator for KDE file managers"
 
 cat << EOF
-FFmpegthumbnailer is a lightweight video thumbnailer that can be used by file
-managers to create thumbnails for your video files.
+FFmpeg Thumbnailer is a video thumbnail generator for KDE file managers.
 EOF
