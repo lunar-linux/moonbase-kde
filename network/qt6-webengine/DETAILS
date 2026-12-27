@@ -1,18 +1,18 @@
           MODULE=qt6-webengine
-         VERSION=6.140.0-rc
+         VERSION=6.140.1
           SOURCE=qtwebengine-everywhere-src-$VERSION.tar.xz
-      SOURCE_URL=https://download.qt.io/development_releases/qtwebengine/$VERSION/
-      SOURCE_VFY=sha256:61257967afd9803a1db6403e86ea25c4efff8fad479bda365a9d81bfd709f621
+      SOURCE_URL=https://download.qt.io/official_releases/qtwebengine/6.140/6.140.1/src/
+      SOURCE_VFY=sha256:41178e50c07c5c2d33e6852b7eca50a45124a492872fc0cad6ad056cb4e6f9d3
 SOURCE_DIRECTORY=$BUILD_DIRECTORY/qtwebengine-everywhere-src-${VERSION%-*}
    MODULE_PREFIX=${QT6_PREFIX:-/usr/lib}
         WEB_SITE=http://qt-project.org
          ENTERED=20211101
-         UPDATED=20261005
+         UPDATED=20261226
            SHORT="support for web applications using the Chromium browser project"
-PSAFE=no
 
 cat << EOF
 Provides support for web applications using the Chromium browser project.
 
-Note; this is now a separate release, see;   https://www.qt.io/blog/qt-webengine-will-release-separate
+Note; this is now a separate release, see;
+ https://www.qt.io/blog/qt-webengine-will-release-separate
 EOF

@@ -1,0 +1,5 @@
+default_pre_build
+
+# only needed for code coverage builds and is not present unless rustc was built with profiler support
+sed -e '/skip_stdlib_files = \[/,/\]/{/"profiler_builtins",/d}' \
+    -i src/3rdparty/chromium/build/rust/std/BUILD.gn
